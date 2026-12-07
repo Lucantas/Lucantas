@@ -16,7 +16,7 @@ More on each one, with screenshots, in my [portfolio](https://lucantas.github.io
 
 ### Day to day
 
-Go · Node.js · TypeScript · PHP · AWS Lambda/SAM · Terraform · Docker · PostgreSQL · MySQL · React
+Go · Node.js · TypeScript · Python · PHP · AWS Lambda/SAM · Terraform · Docker · PostgreSQL · MySQL · React
 
 ### GitHub stats
 
